@@ -425,6 +425,8 @@ export const IntegrationPermission = [
 	'datastore_record_write',
 	'datastore_query_read',
 	'datastore_query_write',
+	'datastore_vector_read',
+	'datastore_vector_write',
 	'cdp_profile_read',
 	'cdp_profile_write',
 	'cdp_segment_read',
