@@ -1394,6 +1394,7 @@ export interface IIntegrationSupport {
 	virtual_webhook_resident_id?: TSupportInboundType;
 	list_rateplan_id?: TSupportInboundType;
 	search_country?: TSupportInboundType;
+	list_namespace?: TSupportInboundType;
 }
 
 export interface IInvoice {
