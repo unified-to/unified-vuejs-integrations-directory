@@ -807,6 +807,7 @@ export const ObjectType = [
 	'datastore_table',
 	'datastore_record',
 	'datastore_query',
+	'datastore_vector',
 	'cdp_profile',
 	'cdp_segment',
 	'cdp_event',
