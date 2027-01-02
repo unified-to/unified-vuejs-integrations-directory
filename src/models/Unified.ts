@@ -582,6 +582,8 @@ export const IntegrationPermission = [
 	'dms_partsale_write',
 	'dms_opcode_read',
 	'dms_opcode_write',
+	'dms_appraisal_read',
+	'dms_appraisal_write',
 	'printing_product_read',
 	'printing_product_write',
 	'printing_template_read',
@@ -891,6 +893,7 @@ export const ObjectType = [
 	'dms_part',
 	'dms_partsale',
 	'dms_opcode',
+	'dms_appraisal',
 	'printing_product',
 	'printing_template',
 	'printing_file',
@@ -1672,6 +1675,7 @@ export interface IWorkspaceIpAllowlistEntry {
 export interface IFieldmappingMapping {
 	name: string; // The key under `mapped` in returned objects
 	source: string; // Dot path to the value in the integration's raw object (eg. properties.favorite_color). Its last part is what the integration is asked for, as in fields=raw.favorite_color
+	write_source?: string; // Where create and update requests write the value, as a dot path in the integration's request body. Leave empty to write it to source. Set it when the integration takes the value under another name or in another place than it returns it
 }
 
 export interface IFieldmapping {
